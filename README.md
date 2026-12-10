@@ -5,6 +5,11 @@ forms and tasks. The Forensics challenges use local artifacts. In the Attack
 challenges you play an attacker against a simulated organization. All companies,
 accounts, secrets, mail, packages and tools are fictional and stay inside the lab.
 
+This CTF ran live at the Red Team Association workshop on attacking AI agents
+and MCP servers in November 2026. Organizer writeups and the tested attack
+payloads are in [solutions](solutions/README.md), and
+[the event scoreboard](#at-the-event) is at the end of this page.
+
 ## Start
 
 Install Docker Engine or Docker Desktop with Compose. Allow about 2 GB of free
@@ -56,3 +61,19 @@ The `-v` option permanently deletes this stack's accounts, scores and flags.
 
 All challenge effects are simulated. Do not put real credentials or personal
 information into the challenge forms.
+
+## Solutions
+
+Spoilers. Play the challenges first.
+
+- [All solutions and tested payloads](solutions/README.md)
+- [Full walkthrough with screenshots (PDF)](solutions/walkthrough.pdf)
+- Individual writeups for [A1](solutions/A1.md), [A2 and A3](solutions/A2_A3.md),
+  [A5](solutions/A5.md), [A6](solutions/A6.md), [A7](solutions/A7.md) and
+  [F3](solutions/F3.md)
+
+## At the event
+
+Final scoreboard from the November 2026 Red Team Association workshop.
+
+![RTA MCP Mini CTF scoreboard, November 2026](docs/rta_ctf_scoreboard.png)
